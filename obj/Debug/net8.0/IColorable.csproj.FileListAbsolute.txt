@@ -1,0 +1,14 @@
+D:\Test\IColorable\IColorable\bin\Debug\net8.0\IColorable.exe
+D:\Test\IColorable\IColorable\bin\Debug\net8.0\IColorable.deps.json
+D:\Test\IColorable\IColorable\bin\Debug\net8.0\IColorable.runtimeconfig.json
+D:\Test\IColorable\IColorable\bin\Debug\net8.0\IColorable.dll
+D:\Test\IColorable\IColorable\bin\Debug\net8.0\IColorable.pdb
+D:\Test\IColorable\IColorable\obj\Debug\net8.0\IColorable.GeneratedMSBuildEditorConfig.editorconfig
+D:\Test\IColorable\IColorable\obj\Debug\net8.0\IColorable.AssemblyInfoInputs.cache
+D:\Test\IColorable\IColorable\obj\Debug\net8.0\IColorable.AssemblyInfo.cs
+D:\Test\IColorable\IColorable\obj\Debug\net8.0\IColorable.csproj.CoreCompileInputs.cache
+D:\Test\IColorable\IColorable\obj\Debug\net8.0\IColorable.dll
+D:\Test\IColorable\IColorable\obj\Debug\net8.0\refint\IColorable.dll
+D:\Test\IColorable\IColorable\obj\Debug\net8.0\IColorable.pdb
+D:\Test\IColorable\IColorable\obj\Debug\net8.0\IColorable.genruntimeconfig.cache
+D:\Test\IColorable\IColorable\obj\Debug\net8.0\ref\IColorable.dll
